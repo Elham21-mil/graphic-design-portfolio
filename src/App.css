@@ -1,0 +1,212 @@
+
+/* App.css */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #5b0149 50%, #875683 50%);
+  background-attachment: fixed;
+  color: #333;
+  scroll-behavior: smooth;
+}
+
+h1, h2, h3 {
+  margin-bottom: 0.5rem;
+}
+
+section {
+  padding: 4rem 2rem;
+  width: min(95%, 1100px);
+  margin: 0 auto;
+}
+
+/* HeroSection.css */
+.hero {
+  text-align: center;
+  color: white;
+  padding-top: 6rem;
+}
+
+.hero h1 {
+  font-size: 3rem;
+}
+
+.hero-button {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.75rem 1.5rem;
+  background-color: #ffffff;
+  color: #6a0dad;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: background-color 0.3s ease;
+}
+
+.hero-button:hover {
+  background-color: #eee;
+}
+/* ===========================
+   PROJECTS SECTION
+=========================== */
+
+.projects {
+    width: min(95%, 1400px);
+    margin: 0 auto;
+    padding: 80px 0;
+}
+
+.projects h2 {
+    text-align: center;
+    font-size: 2.3rem;
+    margin-bottom: 50px;
+    color: #ffffff;
+}
+
+/* ===========================
+   MASONRY GALLERY
+=========================== */
+
+.masonry-gallery {
+    column-count: 4;
+    column-gap: 20px;
+}
+
+.gallery-item {
+    display: inline-block;
+    width: 100%;
+    margin-bottom: 20px;
+    break-inside: avoid;
+    overflow: hidden;
+    border-radius: 16px;
+    background: white;
+    box-shadow: 0 8px 22px rgba(0,0,0,0.12);
+    transition: transform .3s ease,
+                box-shadow .3s ease;
+}
+
+.gallery-item:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 14px 30px rgba(0,0,0,.18);
+}
+
+.gallery-item img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 16px;
+    transition: transform .4s ease;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.04);
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+/* Large Laptop */
+
+@media (max-width: 1200px) {
+    .masonry-gallery {
+        column-count: 3;
+    }
+}
+
+/* Tablet */
+
+@media (max-width: 900px) {
+    .projects {
+        width: 92%;
+    }
+
+    .masonry-gallery {
+        column-count: 2;
+    }
+
+    .projects h2 {
+        font-size: 2rem;
+    }
+}
+
+/* Large Phone */
+
+@media (max-width: 600px) {
+    .projects {
+        width: 94%;
+        padding: 60px 0;
+    }
+
+    .masonry-gallery {
+        column-count: 1;
+    }
+
+    .projects h2 {
+        font-size: 1.8rem;
+        margin-bottom: 35px;
+    }
+}
+/* SkillsSection.css */
+.skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.skill {
+  background-color: #6a0dad;
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-size: 0.9rem;
+}
+.skills h2 {
+    color: #FFFFFF;
+    font-size: 2.3rem;
+    margin-bottom: 25px;
+}
+
+/* AboutSection.css */
+.about {
+  text-align: center;
+}
+
+.portfolio-link {
+  display: inline-block;
+  margin-top: 1rem;
+  color: #ffffff;
+  font-weight: bold;
+  text-decoration: none;
+}
+.about h2 {
+    color: #FFFFFF;
+    font-size: 2.3rem;
+    margin-bottom: 25px;
+}
+
+.about p {
+    color: #F1F5F9;
+    font-size: 1.1rem;
+    line-height: 1.8;
+    max-width: 800px;
+    margin: 0 auto 20px;
+}
+
+/* ContactSection.css */
+.contact {
+  background-color: #f9f9f9;
+  border-radius: 12px;
+  padding: 2rem;
+  text-align: center;
+}
+
+.contact-button {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.75rem 1.5rem;
+  background-color: #6a0dad;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+}
