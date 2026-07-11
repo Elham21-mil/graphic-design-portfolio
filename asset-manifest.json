@@ -1,15 +1,15 @@
 {
   "files": {
     "main.css": "/graphic-design-portfolio/static/css/main.03a805a7.css",
-    "main.js": "/graphic-design-portfolio/static/js/main.731e479b.js",
+    "main.js": "/graphic-design-portfolio/static/js/main.73ae8035.js",
     "static/js/453.438d9e50.chunk.js": "/graphic-design-portfolio/static/js/453.438d9e50.chunk.js",
     "index.html": "/graphic-design-portfolio/index.html",
     "main.03a805a7.css.map": "/graphic-design-portfolio/static/css/main.03a805a7.css.map",
-    "main.731e479b.js.map": "/graphic-design-portfolio/static/js/main.731e479b.js.map",
+    "main.73ae8035.js.map": "/graphic-design-portfolio/static/js/main.73ae8035.js.map",
     "453.438d9e50.chunk.js.map": "/graphic-design-portfolio/static/js/453.438d9e50.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.03a805a7.css",
-    "static/js/main.731e479b.js"
+    "static/js/main.73ae8035.js"
   ]
 }
