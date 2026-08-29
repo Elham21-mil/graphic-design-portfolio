@@ -1,22 +1,48 @@
-import React from 'react';
-import '../App.css';
+import React from "react";
+import "../App.css";
 
 function AboutSection() {
   return (
-    <section className="about">
-      <h2>About Me</h2>
+    <section id="about" className="about section">
 
-      <p>
-        I'm an Information Systems graduate with a strong passion for graphic
-        design. I enjoy transforming ideas into creative visual designs that are
-        clean, professional, and impactful.
-      </p>
+      <div className="section-label">
+        01 — ABOUT ME
+      </div>
 
-      <p>
-        I create logos, posters, social media posts, certificates, flyers,
-        banners, brochures, and other branding materials using Adobe
-        Illustrator, Adobe Photoshop, Adobe InDesign, and Canva.
-      </p>
+      <div className="about-content">
+
+        <div className="about-title">
+          <h2>
+            DESIGNING
+            <br />
+            <span>WITH PURPOSE.</span>
+          </h2>
+        </div>
+
+        <div className="about-text">
+
+          <p className="large-text">
+            I'm an Information Systems graduate with a strong
+            passion for graphic design and visual communication.
+          </p>
+
+          <p>
+            I enjoy transforming ideas into creative visual
+            designs that are clean, professional, meaningful,
+            and impactful.
+          </p>
+
+          <p>
+            I have completed a three-month graphic design
+            internship where I worked on real design projects
+            and developed practical experience creating
+            professional visual content.
+          </p>
+
+        </div>
+
+      </div>
+
     </section>
   );
 }
